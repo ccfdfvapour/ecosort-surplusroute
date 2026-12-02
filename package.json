@@ -1,0 +1,10 @@
+{
+  "name": "ecosort-surplusroute-app",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "npm --prefix frontend ci",
+    "build": "npm --prefix frontend run build",
+    "dev": "npm --prefix frontend run dev"
+  }
+}
